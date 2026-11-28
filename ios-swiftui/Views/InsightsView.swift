@@ -206,9 +206,13 @@ public struct InsightsView: View {
                                 
                                 Spacer()
                                 
-                                Label("\(habit.streak)d", systemImage: "flame.fill")
-                                    .font(.subheadline.weight(.bold))
-                                    .foregroundStyle(.orange)
+                                HStack(spacing: 3) {
+                                    Image(systemName: "flame.fill")
+                                        .font(.caption.weight(.bold))
+                                    Text("\(habit.streak)d")
+                                        .font(.subheadline.weight(.bold))
+                                }
+                                .foregroundStyle(.orange)
                             }
                         }
                     }

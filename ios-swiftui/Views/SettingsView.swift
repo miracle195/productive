@@ -378,7 +378,7 @@ struct SettingsView: View {
                         HStack {
                             Text("Version")
                             Spacer()
-                            Text("3.2.21 Native SwiftUI (Build 25)")
+                            Text("3.2.22 Native SwiftUI (Build 26)")
                                 .foregroundStyle(.secondary)
                         }
                         
